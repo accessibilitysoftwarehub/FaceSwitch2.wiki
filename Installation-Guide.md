@@ -1,3 +1,5 @@
+[Click here to download](https://github.com/accessibilitysoftwarehub/FaceSwitch2/releases/download/2.0/fr.exe)
+
 ## 1.
 
 ![Image0](https://i.imgur.com/ojV1OHI.png)
