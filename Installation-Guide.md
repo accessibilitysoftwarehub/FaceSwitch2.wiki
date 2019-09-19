@@ -1,17 +1,6 @@
 This is a quick installation guide for the Face Switch 2 software.
 
-save file
-open file
-windows security step 1
-windows security step 2
-installation step 1
-installation step 2
-installation step 3
-open folder
-open program
-running scripts
-dashboard
-
+If you find any difficulties with the installation or how to use this software then refer to the FAQ page.
 
 #### 1 download installer
 [Click here to download](https://github.com/accessibilitysoftwarehub/FaceSwitch2/releases/download/2.0/fr.exe)
