@@ -7,7 +7,11 @@
 /used to track the facial landmark coordinates so that we can use an algorithm to compare the points
 - [opencv-python 4.1.0.25](https://pypi.org/project/opencv-python/)
 /used to capture webcam
-- [imutils 0.5.2](https://pypi.org/project/imutils/)
+- [imutils 0.5.2](https://pypi.org/project/imutils/) 
+/used to convert a detected face shape in to a numpy array
 - [numpy 1.17.0 ](https://pypi.org/project/numpy/)
+/used to hold the facial landmark coordinates
 - [pywin32 224](https://pypi.org/project/pywin32/)
+/used for keyboard input detecting
 - [cmake 3.14.4](https://pypi.org/project/cmake/)
+/this is a dependency for dlib
