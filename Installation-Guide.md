@@ -48,3 +48,6 @@ If you find any difficulties with the installation or how to use this software t
 #### 12 dashboard
 
 ![Image9](https://i.imgur.com/V3sT9OS.png)
+
+### Demonstration
+![gifDemonstration](https://i.imgur.com/PDeQAyX.gif)
