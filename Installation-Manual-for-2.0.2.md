@@ -1,6 +1,6 @@
 This is a quick installation manual for the Face Switch 2 software.
 
-If you have any difficulties with installation or are wondering how to use this software, then please refer to the [FAQ](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/FAQ) page, for more information.
+If you have any difficulties with installation or you're wondering how to use Face Switch, then please refer to the [FAQ](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/FAQ) page, for more information.
 
 ## 1. Download
 [Click this to download](https://github.com/accessibilitysoftwarehub/FaceSwitch2/releases/download/2.0.2/FaceSwitchInstaller.exe)
