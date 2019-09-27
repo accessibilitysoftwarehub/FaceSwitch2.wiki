@@ -1,4 +1,5 @@
 Installation Manual for Face Switch 2.0.2
+
 If you're having difficulties using this software, please refer to the [FAQ](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/FAQ) page.
 
 ## 1. Download
