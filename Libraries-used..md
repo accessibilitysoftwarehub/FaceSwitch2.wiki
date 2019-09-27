@@ -1,6 +1,5 @@
 #### A special thanks to the following creators of these Libraries:
 
-
 - [PyQt5 5.13.0](https://pypi.org/project/PyQt5/)
 /used for setting up our GUI and calling windows prompts
 - [dlib 19.18.0](https://pypi.org/project/dlib/)
