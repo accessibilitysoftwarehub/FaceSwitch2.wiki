@@ -1,4 +1,3 @@
-## Installation Instructions ##
 
 ## 1. Download
 [Click this to download](https://github.com/accessibilitysoftwarehub/FaceSwitch2/releases/download/2.0.2/FaceSwitchInstaller.exe)
