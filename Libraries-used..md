@@ -11,6 +11,6 @@
 - [numpy 1.17.0 ](https://pypi.org/project/numpy/)
 /used to hold the facial landmark coordinates
 - [pywin32 224](https://pypi.org/project/pywin32/)
-/used for keyboard input detecting
+/used for keyboard input detection
 - [cmake 3.14.4](https://pypi.org/project/cmake/)
 /this is a dependency for dlib
