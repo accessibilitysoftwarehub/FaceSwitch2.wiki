@@ -28,4 +28,3 @@ or instead of the last 3 commands after changing directory to the Face Switch di
 ```anaconda
 pipenv run python main.py
 ```
-# 3. 
