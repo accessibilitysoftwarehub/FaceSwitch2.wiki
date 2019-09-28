@@ -24,5 +24,8 @@ pipenv sync
 ```anaconda
 python main.py
 ```
-
+or instead of the last 3 commands after changing directory to the Face Switch directory you can enter:
+```anaconda
+pipenv run python main.py
+```
 # 3. 
