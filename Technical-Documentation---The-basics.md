@@ -1,4 +1,4 @@
-Hey this page is focused on the technical documentation, which will be dedicated to developers whom want to continue this software. This page is so developers can learn how to deal with the common problems that we've had during development.
+This page is focused on the basics of our technical documentation, which will be dedicated to developers whom want to continue this software. This page is so developers know how to run this program inside an anaconda terminal, and demonstrates the basic commands used to do so.
 
 # 1. Git Clone
 
