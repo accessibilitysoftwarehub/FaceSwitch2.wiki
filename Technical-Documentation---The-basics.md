@@ -13,6 +13,8 @@ Okay so when there are new changes that you know about, go back in to the main d
 git pull
 ```
 
+It should now pull the remaining changes from the remote branch. [More about branches later]
+
 
 # 2. Anaconda
 
