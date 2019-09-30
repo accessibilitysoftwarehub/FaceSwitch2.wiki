@@ -45,6 +45,8 @@ And that's it! -
 Now you've got that covered, you now may be wondering what changes could you possibly make towards this repository?
 Please follow the [team management](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Team-Management) documentation for more information!
 
+[If you want more information about Git workflow, then click here.](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+
 # 2. Anaconda
 
 You will need this program to run the 3.6.7 python scripts with a virtual environment.
