@@ -4,4 +4,4 @@
 
 This is where we will create our technical documentation for this project
 
-[View the technical documentation for developers here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Technical-Documentation)
+[View the technical documentation for developers here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Technical)
