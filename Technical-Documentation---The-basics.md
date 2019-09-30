@@ -40,7 +40,10 @@ git pull
 git pull origin "NewFeatureName"
 git push
 ```
-And that's it! 
+And that's it! - 
+
+Now you've got that covered, you now may be wondering what changes could you possibly make towards this repository?
+Please follow the [team management](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Team-Management) documentation for more information!
 
 # 2. Anaconda
 
