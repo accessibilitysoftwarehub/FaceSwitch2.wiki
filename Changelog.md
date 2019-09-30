@@ -1,4 +1,4 @@
-2.0.2 - September 26 2019
+# 2.0.2 - September 26 2019
 
 ## Included
 - Text boxes are now set to read only.
