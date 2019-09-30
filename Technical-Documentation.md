@@ -1,4 +1,4 @@
-This page is focused on the basics of our technical documentation. Basics include the use of git, anaconda, and to demonstrate what each file does. Developers will know how to run this program inside an anaconda prompt, and to perform basic commands such as installing the dependencies and running the main.py file.
+This page is dedicated to our technical documentation. This includes the use of programs such as git and anaconda.
 
 # 1. Git
 You'll need [this](https://git-scm.com/).
