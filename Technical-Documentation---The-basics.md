@@ -3,7 +3,7 @@ This page is focused on the basics of our technical documentation. Basics includ
 # 1. Git
 You'll need [this](https://git-scm.com/).
 
-Once downloaded, you can download the repository with this command:
+Once downloaded, you can now download the repository with this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
@@ -15,6 +15,32 @@ git pull
 
 It should now pull the remaining changes from the remote branch. [More about branches later]
 
+Okay so what happens now is when you make a change it is preferred you create a branch first, instead of make changes on the master. This serves a purpose so that the master is cleaned for all users, currently working on the same master branch. It is usually polite to discuss with the team when you want to upload your data to the master branch, so that new users can pull from an agreed upon branch. Type this command to make a new branch that is based off the master.
+```git
+git checkout -b "NewFeatureName"
+```
+You should now be inside the master branch and are free to make your own personalized changes.
+If you want to save your changes so that someone from a remote location can access your branch, then type this while on your newly created feature branch.
+```git 
+git add .
+git commit -a -m "NewFeatureName"
+git push
+```
+Now someone can access your branch by typing 
+```git 
+git checkout "NewFeatureName"
+```
+Okay so it's now time, and we've all discussed as a team that we should now consider to merge all of the branches we've made, so we tell the team to upload to the master branch one at a time. This is the most important thing. 
+
+In this case we ask you to upload your branch to the master branch..
+This is usually the method
+```git
+git checkout master
+git pull
+git pull origin "NewFeatureName"
+git push
+```
+And that's it! 
 
 # 2. Anaconda
 
