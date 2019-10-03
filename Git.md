@@ -66,3 +66,6 @@ if you don't know what version you're running click [here](https://github.com/ac
 
 #### 22. Check Launch Git Bash, then press Enter
 ![image](https://i.imgur.com/qvHjSvN.png)
+
+#### 23. Welcome to the first git bash terminal!
+[!image](https://i.imgur.com/O3R8Ov2.png)
