@@ -3,7 +3,7 @@ This page is dedicated to our technical documentation. This includes the use of 
 # 1. Git
 You'll need [this](https://git-scm.com/).
 
-Once downloaded, you can now download the repository with this command:
+Once downloaded, you'll need to create a new directory, open a git bash terminal pointing to that directory then insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
