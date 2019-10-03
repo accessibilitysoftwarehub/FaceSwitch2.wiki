@@ -1,14 +1,14 @@
 This page is dedicated to our technical documentation. This includes the use of programs such as git and anaconda.
 
 # 1. Git
-You'll need to follow these instructions to download and install [git](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git)
+You'll need to download and install git bash. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git) to get started.
 
-Once downloaded, you'll need to create a new directory, open a git bash terminal pointing to that directory then insert this command:
+Once downloaded, you'll need to create a new directory, open a git bash terminal inside that directory then insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
 
-When there are changes to the repository, and you want to download the latest version, open up a git bash terminal then enter this command:
+When there are changes to the repository, and you want to download the latest version, open up a git bash terminal inside your git directory then enter this command:
 ```git
 git pull
 ```
