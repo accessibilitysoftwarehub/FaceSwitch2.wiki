@@ -3,11 +3,15 @@ This page is dedicated to our technical documentation. This includes the use of 
 # 1. Git
 You'll need to download and install git bash. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git) to get started.
 
-Once downloaded and installed, create a new directory with 
+Once downloaded, installed and opened, create a new directory with 
 ``` git
 mkdir FaceSwitch 
 ```
-anywhere of your choosing, then open a git bash terminal inside that directory by right clicking the directory and clicking and insert this command:
+Change to that directory with
+``` git
+cd FaceSwitch
+```
+insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
