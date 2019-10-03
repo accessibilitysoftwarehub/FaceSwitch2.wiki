@@ -1,26 +1,27 @@
 This page is dedicated to our technical documentation. This includes the use of programs such as git and anaconda.
 
 # 1. Git
-You'll need [this](https://git-scm.com/).
+You'll need to follow these instructions to download and install [git](
 
 Once downloaded, you'll need to create a new directory, open a git bash terminal pointing to that directory then insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
 
-Okay so when there are new changes that you know about, go back in to the main directory that you installed this software, and open a git terminal then enter this command:
+When there are changes to the repository, and you want to download the latest version, open up a git bash terminal then enter this command:
 ```git
 git pull
 ```
 
-It should now pull the remaining changes from the remote branch. [More about branches later]
-
-Okay so what happens now is when you make a change it is preferred you create a branch first, instead of make changes on the master. This serves a purpose so that the master is cleaned for all users, currently working on the same master branch. It is usually polite to discuss with the team when you want to upload your data to the master branch, so that new users can pull from an agreed upon branch. Type this command to make a new branch that is based off the master.
+What if you want to make a change? 
 ```git
 git checkout -b "NewFeatureName"
 ```
-You should now be inside the master branch and are free to make your own personalized changes.
-If you want to save your changes so that someone from a remote location can access your branch, then type this while on your newly created feature branch.
+
+Now make some changes.
+
+Now you want to push it to the repo so that someone else can download your code.
+
 ```git 
 git add .
 git commit -a -m "NewFeatureName"
@@ -30,10 +31,7 @@ Now someone can access your branch by typing
 ```git 
 git checkout "NewFeatureName"
 ```
-Okay so it's now time, and we've all discussed as a team that we should now consider to merge all of the branches we've made, so we tell the team to upload to the master branch one at a time. This is the most important thing. 
-
-In this case we ask you to upload your branch to the master branch..
-This is usually the method
+Okay so before pushing it to the main master branch, you'll need to read this: [PLACEHOLDER]
 ```git
 git checkout master
 git pull
@@ -42,7 +40,7 @@ git push
 ```
 And that's it! - 
 
-Now you've got that covered, you now may be wondering what changes could you possibly make towards this repository?
+What are you allowed to change?
 Please follow the [team management](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Team-Management) documentation for more information!
 
 [If you want more information about Git workflow, then click here.](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
