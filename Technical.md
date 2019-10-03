@@ -1,7 +1,7 @@
 This page is dedicated to our technical documentation. This includes the use of programs such as git and anaconda.
 
 # 1. Git
-You'll need to follow these instructions to download and install [git](
+You'll need to follow these instructions to download and install [git](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git)
 
 Once downloaded, you'll need to create a new directory, open a git bash terminal pointing to that directory then insert this command:
 ```git 
