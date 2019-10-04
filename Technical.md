@@ -3,15 +3,11 @@ This page is dedicated to our technical documentation. This includes the use of 
 # 1. Git
 You'll need to download and install git bash. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git) to get started.
 
-Once downloaded, installed and opened, your prompt will be in the
-```git
-~
-``` directory. 
-also known as the
+Once downloaded, installed and opened, your prompt will be in the root directory.
+also known as:
 ```git
 C:/users/[user]/
 ``` 
-directory.
 In this directory insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
