@@ -8,7 +8,7 @@ also known as:
 ```git
 C:/users/[user]/
 ``` 
-In this directory insert this command:
+insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
