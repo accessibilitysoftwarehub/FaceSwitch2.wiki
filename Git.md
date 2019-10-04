@@ -68,4 +68,4 @@ if you don't know what bit version you have click [here](https://github.com/acce
 ![image](https://i.imgur.com/qvHjSvN.png)
 
 #### 23. Welcome to the first git bash terminal!
-[!image](https://i.imgur.com/O3R8Ov2.png)
+![image](https://i.imgur.com/O3R8Ov2.png)
