@@ -16,15 +16,21 @@ Welcome to the master branch.
 ![image](https://i.imgur.com/A6uJU2Q.png)
 # 2. Anaconda
 
+You'll need to download and install Anaconda. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Anaconda) for a anaconda installation code.
+
 You will need this program to run the 3.6.7 python scripts with a virtual environment.
-This virtual environment is used to import libraries as a temporary directory so it isn't installed to the permanent storage of your computer. This is aimed for ease of use, so that you don't have to deal with downloading / installing packages individually - this is because all the packages will be installed for you because of a pip file which contains all the packages required for the program to work properly. To use the virtual environment you'll need to open Anaconda Prompt... and then type this command:
+This virtual environment is used to import libraries as a temporary directory so it isn't installed to the permanent storage of your computer. This is aimed for ease of use, so you don't need to deal with downloading / installing packages separately - because everything will be supplied for you. To use the virtual environment you'll need to open Anaconda Prompt... and then type this command:
 ```anaconda
 cd C:\Users\user\FaceSwitch2
 pipenv shell
 pipenv sync
+```
+Now that everything is set to go, you want to run the program with this command:
+```anaconda
 python main.py
 ```
-or instead of the last 3 commands after changing directory to the Face Switch directory you can enter:
+*Message for developers*
+Sometimes this command can be run straight after anaconda loads.
 ```anaconda
 pipenv run python main.py
 ```
