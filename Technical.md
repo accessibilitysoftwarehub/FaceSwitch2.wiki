@@ -10,7 +10,7 @@ git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
 Then change to that directory with this command:
 ``` git
-git cd FaceSwitch2
+cd FaceSwitch2
 ```
 Welcome to the master branch.
 
