@@ -65,4 +65,8 @@ If you are unsure, [use this link to find out.](https://github.com/accessibility
 ### 22. A window will appear.
 ![image](https://i.imgur.com/WrjJQbW.png)
 
-### 24. Congratulations, you have successfully downloaded, installed, and opened anaconda! 
+### 24. Congratulations, you have successfully downloaded, installed, and opened anaconda!
+
+At this point, you can now return to the previous page, or you can click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Technical)
+
+and run the FaceSwitch software!
