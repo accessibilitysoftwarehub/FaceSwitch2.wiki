@@ -13,7 +13,7 @@ Change directory to FaceSwitch2
 cd FaceSwitch2
 ```
 Welcome to the master branch.
-
+![image](https://i.imgur.com/A6uJU2Q.png)
 # 2. Anaconda
 
 You will need this program to run the 3.6.7 python scripts with a virtual environment.
