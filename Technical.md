@@ -3,11 +3,16 @@ This page is dedicated to our technical documentation. This includes the use of 
 # 1. Git
 You'll need to download and install git bash. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git) to get started.
 
-Once downloaded, installed and opened, create a new directory with 
-insert this command:
+Once downloaded, installed and opened, your prompt will be in the C:/users/[user]/ directory. 
+In this directory insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
+Then change to that directory with this command:
+``` git
+git cd FaceSwitch2
+```
+Welcome to the master branch.
 
 # 2. Anaconda
 
