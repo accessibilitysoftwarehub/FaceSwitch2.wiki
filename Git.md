@@ -11,7 +11,7 @@ How to install git 101:
 #### 4. It should open a prompt whether to save it. But if it doesn't, click on which bit your computer is using.
 ![image](https://i.imgur.com/hchM32q.png)
 
-if you don't know what version you're running click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git---Bit-version)
+if you don't know what bit version you have click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git---Determing-bit-version)
 
 #### 5. Click Save File
 ![image](https://i.imgur.com/5bZMHk0.png)
