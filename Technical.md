@@ -10,7 +10,8 @@ Once downloaded, installed and opened, your prompt will be in the
 also known as the
 ```git
 C:/users/[user]/
-``` directory.
+``` 
+directory.
 In this directory insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
