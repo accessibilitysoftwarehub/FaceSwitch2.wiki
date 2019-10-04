@@ -27,10 +27,10 @@ If you are unsure, [use this link to find out.](https://github.com/accessibility
 ### 9. Click I Agree
 ![image](https://i.imgur.com/an5n21B.png)
 
-### 10. Click Next
+### 10. Click Next >
 ![image](https://i.imgur.com/E1qO00U.png)
 
-### 11. Click Next
+### 11. Click Next >
 ![image](https://i.imgur.com/SG8sjDJ.png)
 
 ### 12. Click Install
@@ -49,7 +49,7 @@ If you are unsure, [use this link to find out.](https://github.com/accessibility
 ![Image](https://i.imgur.com/IqMO54v.png)
 
 ### 17. Uncheck Learn how to get started with Anaconda
-![Image](https://i.imgur.com/IqMO54v.png
+![Image](https://i.imgur.com/IqMO54v.png)
 
 ### 18. Click Finish
 ![image](https://i.imgur.com/iQHRV2X.png)
