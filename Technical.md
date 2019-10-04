@@ -16,7 +16,7 @@ Welcome to the master branch.
 ![image](https://i.imgur.com/A6uJU2Q.png)
 # 2. Anaconda
 
-You'll need to download and install Anaconda. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Anaconda) for a anaconda installation code.
+You'll need to download and install Anaconda. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Anaconda) for an Anaconda - how-to-use guide.
 
 You will need this program to run the 3.6.7 python scripts with a virtual environment.
 This virtual environment is used to import libraries as a temporary directory so it isn't installed to the permanent storage of your computer. This is aimed for ease of use, so you don't need to deal with downloading / installing packages separately - because everything will be supplied for you. 
