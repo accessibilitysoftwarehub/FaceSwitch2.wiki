@@ -16,42 +16,7 @@ insert this command:
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
 
-When there are changes to the repository, and you want to download the latest version, open up a git bash terminal inside your git directory then enter this command:
-```git
-git pull
-```
 
-What if you want to make a change? 
-```git
-git checkout -b "NewFeatureName"
-```
-
-Now make some changes.
-
-Now you want to push it to the repo so that someone else can download your code.
-
-```git 
-git add .
-git commit -a -m "NewFeatureName"
-git push
-```
-Now someone can access your branch by typing 
-```git 
-git checkout "NewFeatureName"
-```
-Okay so before pushing it to the main master branch, you'll need to read this: [PLACEHOLDER]
-```git
-git checkout master
-git pull
-git pull origin "NewFeatureName"
-git push
-```
-And that's it! - 
-
-What are you allowed to change?
-Please follow the [team management](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Team-Management) documentation for more information!
-
-[If you want more information about Git workflow, then click here.](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 # 2. Anaconda
 
