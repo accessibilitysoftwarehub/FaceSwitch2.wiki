@@ -17,7 +17,7 @@ If you're having difficulties using this software, please refer to the [common e
 
 ![2](https://i.imgur.com/zc3eQ6I.png)
 
-## 5. Create a desktop shortcut (optional)
+## 5. Click create a desktop shortcut, then click Next >
 
 ![3](https://i.imgur.com/eGzMfOo.png)
 
@@ -25,7 +25,7 @@ If you're having difficulties using this software, please refer to the [common e
 
 ![4](https://i.imgur.com/yb1ZbHF.png)
 
-## 7. Launch FaceSwitch
+## 7. Click Launch FaceSwitch then press Finish
 
 ![5](https://i.imgur.com/aNY7zfT.png)
 
