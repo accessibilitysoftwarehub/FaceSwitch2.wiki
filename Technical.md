@@ -8,7 +8,7 @@ insert this command:
 ```git 
 git clone https://github.com/accessibilitysoftwarehub/FaceSwitch2.git
 ```
-Then change to that directory with this command:
+Change directory to FaceSwitch2
 ``` git
 cd FaceSwitch2
 ```
