@@ -1,3 +1,13 @@
+# 2.0.3 - October 7 2019
+
+## Included
+- Rearranged widgets on the GUI.
+- Changed QPlainTextEdit StyleSheet.
+- Changed icon for executable.
+
+## Known Bugs
+- Installer icon is set to default.
+
 # 2.0.2 - September 26 2019
 
 ## Included
@@ -8,7 +18,7 @@
 - Readjusted layout.
 - Created new window to change keybinds.
 
-## Bugs
+## Known Bugs
 - Spacebar cannot be assigned to a hotkey
 - small case "a" automatically assigns to larger case "A"
 - when clicking on a new textbox, the previous text is still there.
