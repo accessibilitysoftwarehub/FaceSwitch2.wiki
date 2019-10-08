@@ -8,7 +8,7 @@
 ## Known Bugs
 - Installer icon is set to default.
 - Icon is hard to see depending on window color.
-- Thresholds don't always load correctly.
+- Thresholds don't always load.
 
 # 2.0.2 - September 26 2019
 
