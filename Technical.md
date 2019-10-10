@@ -67,3 +67,19 @@ This file is generated with the _pipenv lock_ command, and converts the pipfile 
 #### .gitignore
 This file is used to ignore pushing certain files when pushing the local repository to the remote repository.
 
+# 4. Creating the .exe
+For this you will need to install pyinstaller with the command:
+```anaconda
+pip install pyinstaller
+```
+
+Now with pyinstaller installed you are now ready to turn the main.py in to an .exe as well as ship the dependencies.
+
+```anaconda
+pipenv shell
+pipenv sync
+pyinstaller main.py
+```
+When you've used this command, it should perform some scripts and will create a dist folder.
+Go to dist > main > and then you should be able to double click the main.exe in that directory.
+
