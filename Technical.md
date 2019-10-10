@@ -83,3 +83,13 @@ pyinstaller main.py
 When you've used this command, it should perform some scripts and will create a dist folder.
 Go to dist > main > and then you should be able to double click the main.exe in that directory.
 
+# 5. Creating an installer with inno setup..
+
+Download innosetup-6.0.2.exe [here](http://www.jrsoftware.org/isdl.php)
+Install it and open Inno Setup Compiler.
+
+Create a new script file using the Script Wizard >
+Click Next >
+Enter the information then click Next >
+![here](https://i.imgur.com/ZEF5U5d.png)
+
