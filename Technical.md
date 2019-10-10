@@ -89,7 +89,22 @@ Download innosetup-6.0.2.exe [here](http://www.jrsoftware.org/isdl.php)
 Install it and open Inno Setup Compiler.
 
 Create a new script file using the Script Wizard >
+
 Click Next >
+
 Enter the information then click Next >
 ![here](https://i.imgur.com/ZEF5U5d.png)
 
+Leave everything default then click Next >
+
+Browse for the .exe you created in step 4.
+
+Add folder and click the dist / main folder that pyinstaller created.
+
+Click Yes to "Should files in subfolders of "" be included?"
+
+Click Next >
+
+Leave everything as default, then click Next >
+
+Again, leave everything as default, then click Next >
