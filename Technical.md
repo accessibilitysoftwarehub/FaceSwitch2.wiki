@@ -129,17 +129,17 @@ It's time to add the Icons.
 
 Add this line at the top with all the other definitions.
 
-```script
+```pascal
 #define MyAppIcoName "facial_landmarks_68markup-768x619.ico"
 ```
 
 add this line under [Files], except  change the source address to the icon you are using.
-```script
+```pascal
 Source: "C:\Users\user\Desktop\FR\FaceSwitch2\dist\main\resources\facial_landmarks_68markup-768x619.ico"; DestDir: "{app}"
 ```
 
 add this line under [Icons]
-```script
+```pascal
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\resources\{#MyAppIcoName}"; Tasks: desktopicon
 ```
 
