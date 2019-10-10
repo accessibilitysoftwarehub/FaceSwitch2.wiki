@@ -108,3 +108,41 @@ Click Next >
 Leave everything as default, then click Next >
 
 Again, leave everything as default, then click Next >
+
+Again, leave everything as default, then click Next >
+
+Again, leave everything as default, then click Next >
+
+Browse for desktop
+
+Compiler output base file name, is the name of the installer. Type in anything, most preferably something around "FaceSwitchInstaller"
+
+Click Next >
+
+leave everything as default, then click Next >
+
+Click Finish
+
+Click No to "Would you like to compile the new script now?"
+
+It's time to add the Icons.
+
+Add this line at the top with all the other definitions.
+
+```script
+#define MyAppIcoName "facial_landmarks_68markup-768x619.ico"
+```
+
+add this line under [Files], except  change the source address to the icon you are using.
+```script
+Source: "C:\Users\user\Desktop\FR\FaceSwitch2\dist\main\resources\facial_landmarks_68markup-768x619.ico"; DestDir: "{app}"
+```
+
+add this line under [Icons]
+```script
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\resources\{#MyAppIcoName}"; Tasks: desktopicon
+```
+
+now you can press the green play button to run the script!
+
+You should have a new installer on your desktop!
