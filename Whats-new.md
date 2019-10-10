@@ -9,6 +9,7 @@
 - Installer icon is set to default.
 - Icon is hard to see depending on window color.
 - Thresholds don't always load.
+- Sometimes activated key-binds deactivate the face recognition.
 
 # 2.0.2 - September 26 2019
 
