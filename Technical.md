@@ -1,7 +1,7 @@
-This page is dedicated to our technical documentation. This includes the use of programs such as git and anaconda.
+This page is dedicated to the technical portion of our mark. 
 
 # 1. Git
-You'll need to download and install git bash. Click [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git) to get started.
+First, you will need to get git bash. You can get git bash [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git).
 
 Once downloaded, installed and opened
 insert this command:
@@ -22,19 +22,19 @@ You will need this program to run the 3.6.7 python scripts with a virtual enviro
 
 ## Running the software
 
-To use the virtual environment you'll need to open Anaconda Prompt... and then type this command:
+To use the virtual environment you'll need to open an Anaconda Prompt and then type this command in to it:
 
 ```anaconda
 cd C:\Users\user\FaceSwitch2
 pipenv shell
 pipenv sync
 ```
-Now that everything is set to go, you want to run the program with this command:
+Now that everything is set to go, you will want to run the program with this command:
 ```anaconda
 python main.py
 ```
 *Message for developers*
-Sometimes this command can be run straight after anaconda loads.
+Sometimes this command can be run straight after anaconda opens.
 ```anaconda
 pipenv run python main.py
 ```
