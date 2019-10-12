@@ -10,6 +10,7 @@
 - Icon is hard to see depending on window color.
 - Thresholds don't always load.
 - Sometimes activated key-binds deactivate the face recognition.
+- The user had to calibrate again once the program was already setup.
 
 # 2.0.2 - September 26 2019
 
