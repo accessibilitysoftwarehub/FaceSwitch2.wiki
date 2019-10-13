@@ -1,3 +1,13 @@
+# 2.0.4 - October 14 2019
+
+## Included
+- Installer icon change
+- Face Switch icon change
+- Left and right click added to keybind
+
+## Known Bugs
+- No known bugs
+
 # 2.0.3 - October 7 2019
 
 ## Included
