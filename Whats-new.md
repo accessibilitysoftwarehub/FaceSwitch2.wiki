@@ -6,7 +6,7 @@
 - Left and right click added to keybind
 
 ## Known Bugs
-- No known bugs
+- Page up and Page down may not immediately work when creating hotkey, we are looking into this.
 
 # 2.0.3 - October 7 2019
 
