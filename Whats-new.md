@@ -3,7 +3,9 @@
 ## Included
 - Installer icon change
 - Face Switch icon change
-- Left and right click added to keybind
+- Left and right click buttons added
+- Left and Right Click simulated mouse click functionality added
+- Confirm button added to key assignment
 
 ## Known Bugs
 - Page up and Page down may not immediately work when creating hotkey, we are looking into this.
