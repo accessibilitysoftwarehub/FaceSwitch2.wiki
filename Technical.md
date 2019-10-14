@@ -128,12 +128,12 @@ It's time to add the Icons.
 Add this line at the top with all the other definitions.
 
 ```pascal
-#define MyAppIcoName "facial_landmarks_68markup-768x619.ico"
+#define MyAppIcoName "face_switch_2_icon_black.ico"
 ```
 
 add this line under [Files], except  change the source address to the icon you are using.
 ```pascal
-Source: "C:\Users\user\Desktop\FR\FaceSwitch2\dist\main\resources\facial_landmarks_68markup-768x619.ico"; DestDir: "{app}"
+Source: "C:\Users\user\Desktop\FR\FaceSwitch2\dist\main\resources\face_switch_2_icon_black.ico"; DestDir: "{app}"
 ```
 
 add this line under [Icons]
