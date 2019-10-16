@@ -168,6 +168,6 @@ add this line under [Icons]
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\resources\{#MyAppIcoName}"; Tasks: desktopicon
 ```
 
-now you can press the green play button to run the script!
+now you can press the green play button to run the script or press F9!
 
-You should have a new installer on your desktop!
+Wait until it finishes, and then you should have a new installer on your desktop!
