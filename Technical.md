@@ -86,40 +86,67 @@ Go to dist > main > and then you should be able to double click the main.exe in 
 Download innosetup-6.0.2.exe [here](http://www.jrsoftware.org/isdl.php)
 Install it and open Inno Setup Compiler.
 
-Create a new script file using the Script Wizard >
+Create a new script file using the Script Wizard then Click Ok >
+
+![image](https://i.imgur.com/xdfwzEj.png)
 
 Click Next >
 
+![image](https://i.imgur.com/BfTJD1y.png)
+
 Enter the information then click Next >
-![here](https://i.imgur.com/ZEF5U5d.png)
+
+![here](https://i.imgur.com/QtAnIGd.png)
 
 Leave everything default then click Next >
 
+![here](https://i.imgur.com/tcsHObP.png)
+
 Browse for the .exe you created in step 4.
 
-Add folder and click the dist / main folder that pyinstaller created.
+![image](https://i.imgur.com/ijtt3ZD.png)
+
+![image](https://i.imgur.com/qTmPy24.png)
+
+Click Add folder and click the dist / main folder that pyinstaller created.
+
+![image](https://i.imgur.com/KRQCfjO.png)
 
 Click Yes to "Should files in subfolders of "" be included?"
 
 Click Next >
 
+![image](https://i.imgur.com/VypQuTD.png)
+
 Leave everything as default, then click Next >
 
-Again, leave everything as default, then click Next >
+![image](https://i.imgur.com/Hv93BvX.png)
 
 Again, leave everything as default, then click Next >
 
-Again, leave everything as default, then click Next >
+![image](https://i.imgur.com/HW3p1cR.png)
+
+Select your languages, then click Next >
+
+![image](https://i.imgur.com/qNqS8IN.png)
 
 Browse for desktop
 
 Compiler output base file name, is the name of the installer. Type in anything, most preferably something around "FaceSwitchInstaller"
 
+Change the custom installer icon like so :
+
 Click Next >
+
+![image](https://i.imgur.com/fx4gN18.png)
 
 leave everything as default, then click Next >
 
+![image](https://i.imgur.com/9zmCsxy.png)
+
 Click Finish
+
+![image](https://i.imgur.com/wOVGt7r.png)
 
 Click No to "Would you like to compile the new script now?"
 
