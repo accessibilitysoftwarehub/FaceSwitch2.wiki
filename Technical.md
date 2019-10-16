@@ -168,6 +168,15 @@ add this line under [Icons]
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\resources\{#MyAppIcoName}"; Tasks: desktopicon
 ```
 
+Now it's time to add the deletion of previous software.
+
+add this under the [Files] tab, as a new section.
+
+```pascal
+[InstallDelete]
+Type: filesandordirs; Name: C:\Users\user\.FaceSwitch2
+```
+
 now you can press the green play button to run the script or press F9!
 
 Wait until it finishes, and then you should have a new installer on your desktop!
