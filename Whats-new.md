@@ -9,7 +9,6 @@
 
 ## Known Bugs
 - Page up and Page down may not immediately work when creating hotkey, we are looking into this.
-- The 'Enter' button when creating hotkeys was removed, we will bring it back in the next release with new text 'Confirm'
 - Title is still 2.0.3
 - Tab key doesn't work and also some other keys.
 
