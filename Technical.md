@@ -103,6 +103,8 @@ Once open, click File -> Open -> Then search for the .exe file you made in step 
 
 You will now need to right click the Icon folder, and click replace icon.
 
+![image](https://i.imgur.com/SSlu8QT.png)
+
 Click Open file with new icon...
 
 ![image](https://i.imgur.com/XRcszBq.png)
