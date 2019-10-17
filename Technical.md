@@ -216,7 +216,7 @@ add this under the [Files] tab, as a new section.
 
 ```pascal
 [InstallDelete]
-Type: filesandordirs; Name: C:\Users\user\.FaceSwitch2
+Type: filesandordirs; Name: "C:\Users\{username}\.FaceSwitch2"
 ```
 
 now you can press the green play button to run the script or press F9!
