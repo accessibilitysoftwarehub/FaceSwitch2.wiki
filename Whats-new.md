@@ -7,6 +7,8 @@
 - .exe icon changed from default and should now show in the start menu
 - No webcam detected prompt comes up
 - "Anger" changed to "snarl" to make it consistent
+- Add/Remove features Face Switch icon is now showing
+- The .FaceSwitch2.0 folder is deleted during installation
 
 # 2.0.4 - October 14 2019
 
