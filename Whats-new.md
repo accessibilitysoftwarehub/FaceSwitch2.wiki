@@ -1,3 +1,11 @@
+# 2.0.5 - October 18 2019
+
+- Minor bug fixes
+- New Quit button 
+- Confirm key added
+- Removed draggable window
+- .exe icon changed, so it now shows in start menu
+
 # 2.0.4 - October 14 2019
 
 ## Included
