@@ -15,3 +15,4 @@
 - [cmake 3.14.4](https://pypi.org/project/cmake/)
 /this is a dependency for dlib
 - [pynput 1.4.4](https://pypi.org/project/pynput/)
+/used to track mouse clicks
