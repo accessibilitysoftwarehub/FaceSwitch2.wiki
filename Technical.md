@@ -81,7 +81,47 @@ pyinstaller main.py
 When you've used this command, it should perform some scripts and will create a dist folder.
 Go to dist > main > and then you should be able to double click the main.exe in that directory.
 
-# 5. Creating an installer with inno setup..
+# 5. Converting the .exe icon!
+
+Download resource hacker: http://www.angusj.com/resourcehacker/
+
+Scroll to the bottom and click the .EXE install.
+
+Once downloaded, open it and click Install.
+
+![image](https://i.imgur.com/jskSSmQ.png)
+
+Uncheck View ReadMe.txt and click Finish
+
+![image](https://i.imgur.com/GSRM9se.png)
+
+Go to the start menu, start typing Resource Hacker then open it up once the search results complete.
+
+Once open, click File -> Open -> Then search for the .exe file you made in step 4
+
+![image](https://i.imgur.com/KG4hKnY.png)
+
+You will now need to right click the Icon folder, and click replace icon.
+
+Click Open file with new icon...
+
+![image](https://i.imgur.com/XRcszBq.png)
+
+And then navigate to the location of the new icon, and click Open.
+
+![image](https://i.imgur.com/5im9eu6.png)
+
+Now you need to click Replace.
+
+![image](https://i.imgur.com/rwUoxCa.png)
+
+Click File -> Save.
+
+Congratulations, you're .exe should have a new icon!
+
+![image](https://i.imgur.com/bIDY7fy.png)
+
+# 6. Creating an installer with inno setup..
 
 Download innosetup-6.0.2.exe [here](http://www.jrsoftware.org/isdl.php)
 Install it and open Inno Setup Compiler.
