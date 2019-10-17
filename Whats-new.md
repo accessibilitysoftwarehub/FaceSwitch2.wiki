@@ -4,7 +4,9 @@
 - New Quit button 
 - Confirm key added
 - Removed draggable window
-- .exe icon changed, so it now shows in start menu
+- .exe icon changed from default and should now show in the start menu
+- No webcam detected prompt comes up
+- "Anger" changed to "snarl" to make it consistent
 
 # 2.0.4 - October 14 2019
 
