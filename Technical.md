@@ -1,4 +1,4 @@
-This page is dedicated to the technical portion of our mark. 
+This page is dedicated to the technical dcoumentation portion of our assessment. 
 
 # 1. Git
 First, you will need to get git bash. You can get git bash [here](https://github.com/accessibilitysoftwarehub/FaceSwitch2/wiki/Git).
