@@ -1,3 +1,10 @@
+# 2.0.6 - November 13 2019
+
+- Minor bug fixes
+- New keyboard simulation
+- Removed left and right click buttons
+- Lowered sizing for fonts
+
 # 2.0.5 - October 18 2019
 
 - Minor bug fixes
