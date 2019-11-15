@@ -5,6 +5,11 @@
 - Removed left and right click buttons
 - Lowered sizing for fonts
 
+## Known Bugs
+
+- Error messages appear when you have a virus scanner and the only way to remove this is to turn off your virus scanner. We are currently working on a fix for this.
+- The F12 key isn't working well with the eye-gaze-tracking software.
+
 # 2.0.5 - October 18 2019
 
 - Minor bug fixes
