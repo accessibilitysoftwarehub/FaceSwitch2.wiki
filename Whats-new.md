@@ -1,3 +1,7 @@
+# 2.0.7 - November 18 2019
+
+- Recognition was too fast, so we decided to slow it down by adding additional slots to the array.
+
 # 2.0.6 - November 13 2019
 
 - Minor bug fixes
