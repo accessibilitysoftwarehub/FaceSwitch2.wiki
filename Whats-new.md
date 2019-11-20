@@ -1,3 +1,7 @@
+# 2.0.8 November 20 2019
+
+- Slider added, to change interval between each facial gesture registration.
+
 # 2.0.7 - November 18 2019
 
 - Recognition was too fast, so we decided to slow it down by adding additional slots to the array.
