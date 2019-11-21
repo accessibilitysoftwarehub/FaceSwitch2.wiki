@@ -5,4 +5,4 @@
  "failed to execute script fr", "KeyError: leftWinkKey"**
 ![0](https://i.imgur.com/t64wBA8.png)
 
-> This error means you currently already have a state_settings.json setting saved from previous installations. Go to C:\\Users\\[Userhere]\\.FaceSwitch2 and delete the "state_settings.json" file.
+> This error means you have a save_settings.json file from an older version!. Go to C:\\Users\\[Userhere]\\.FaceSwitch2 and delete the "state_settings.json" file to fix this error!
