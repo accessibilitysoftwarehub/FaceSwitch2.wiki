@@ -16,3 +16,5 @@
 /this is a dependency for dlib
 - [pynput 1.4.4](https://pypi.org/project/pynput/)
 /used to track mouse clicks
+- [PyInstaller 3.5](https://pypi.org/project/PyInstaller/)
+/used to convert python file in to exe.
