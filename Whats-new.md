@@ -1,6 +1,6 @@
 # 2.0.8 November 20 2019
 
-- Slider added, to change interval between each facial gesture registration.
+- Slider added to change key repetition/gesture recognition rate.
 
 # 2.0.7 - November 18 2019
 
