@@ -1,3 +1,7 @@
+# 2.0.9 November 21 2019
+
+- Slider layout changed slightly.
+
 # 2.0.8 November 20 2019
 
 - Slider added to change key repetition/gesture recognition rate.
