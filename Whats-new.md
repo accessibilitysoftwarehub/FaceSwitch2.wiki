@@ -19,8 +19,8 @@
 
 ## Known Bugs
 
-- Error messages appear when you have a virus scanner and the only way to remove this is to turn off your virus scanner. We are currently working on a fix for this.
-- The F12 key isn't working well with the eye-gaze-tracking software.
+- Error messages appear when you have a virus scanner and the only way to remove this is to disable your virus scanner.
+- The Tobii eye tracking software doesn't listen for virtual key press events, so features like "mouse warp" won't be activated with gestures from our software.
 
 # 2.0.5 - October 18 2019
 
